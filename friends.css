@@ -177,7 +177,6 @@
   }
 
 
-
   .face {
 
     position: absolute;
@@ -300,7 +299,7 @@
     color: var(--muted);
 
     text-transform: uppercase;
-
+  }
 
 
     .progress-bar {
@@ -424,7 +423,7 @@
     letter-spacing: 0.15em;
 
     text-transform: uppercase;
-
+  
   
 
   a {
