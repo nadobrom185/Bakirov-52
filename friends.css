@@ -100,7 +100,7 @@
 
     transition: background 0.3s ease, color 0.3s ease;
 
-    background: url('ваш фон');
+    background: url('https://raw.githack.com/nadobrom185/Bakirov-52/main/3f10bdb2ef3e2547b3c4576b98636dec.jpg');
 
   }
 
@@ -333,7 +333,7 @@
 
       width: 0%;
 
-      background: ваш цвет;
+      background: yellow;
 
       transition: width 0.1s linear;
 
