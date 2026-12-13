@@ -8,9 +8,12 @@
 
   overflow: hidden;
 
-}  
+}
+
 @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&display=swap");
+
 @layer reset, tokens, base, layout, cube, ui, cards, reveal, theme, responsive;
+
 @layer reset {
 
   *,
@@ -26,8 +29,10 @@
     padding: 0;
 
   }
-
 }
+
+
+
 @layer tokens {
 
   :root {
@@ -81,8 +86,9 @@
     --z-ui: 10;
 
   }
-
 }
+
+
 
 @layer base {
 
@@ -103,8 +109,9 @@
     background: url('https://raw.githack.com/nadobrom185/Bakirov-52/main/3f10bdb2ef3e2547b3c4576b98636dec.jpg');
 
   }
-
 }
+
+
 @layer layout {
 
   #scene {
@@ -154,8 +161,10 @@
     padding: 6rem calc(5rem + var(--ui-inset)) 6rem 5rem;
 
   }
-
 }
+
+
+
 @layer cube {
 
   #cube {
@@ -175,6 +184,7 @@
     will-change: transform;
 
   }
+
 
 
   .face {
@@ -276,8 +286,10 @@
     transform: rotateX(90deg) translateZ(calc(var(--s) / 2));
 
   }
-
 }
+
+
+
 @layer ui {
 
   #upbar {
@@ -299,7 +311,7 @@
     color: var(--muted);
 
     text-transform: uppercase;
-  }
+
 
 
     .progress-bar {
@@ -332,7 +344,7 @@
 
       width: 0%;
 
-      background: yellow;
+      background: #556B2F;
 
       transition: width 0.1s linear;
 
@@ -343,15 +355,17 @@
     .scene-label {
 
       font-size: 0.6rem;
-
-      color: var(--accent);
+color: var(--accent);
 
       margin-block-start: 0.4rem;
 
     }
-
   }
-  #face_caption {
+
+
+
+
+#face_caption {
 
     position: fixed;
 
@@ -402,11 +416,14 @@
     line-height: 1;
 
   }
-  #left-text {
+
+
+
+#left-text {
 
     position: fixed;
 
-    left: -12%;
+    left: -10%;
 
     top: 40%;
 
@@ -423,7 +440,7 @@
     letter-spacing: 0.15em;
 
     text-transform: uppercase;
-  
+
   
 
   a {
@@ -435,15 +452,17 @@
     }  
 
 }
+}
 
-} 
+
+
 #right-text {
 
     position: fixed;
 
     right: 5%;
 
-    top: 65%;
+    top: 55%;
 
     transform: translateY(50%) rotate(90deg);
 
@@ -461,7 +480,9 @@
 
 }
 
-  @layer cards {
+
+
+@layer cards {
 
   .text-card {
 
@@ -510,9 +531,11 @@
       max-width: 28.75rem;
 
     }
-
   }
-   .tag {
+
+
+
+.tag {
 
     font-size: 0.6rem;
 
@@ -553,7 +576,10 @@
     font-size: clamp(2.2rem, 5vw, 4rem);
 
   }
-   .body-text {
+
+
+
+.body-text {
 
     font-size: 0.78rem;
 
@@ -564,7 +590,10 @@
     margin-block-start: 1.25rem;
 
   }
-  .button-row {
+
+
+
+.button-row {
 
     display: flex;
 
@@ -687,12 +716,11 @@
       width: 0.6875rem;
 
       height: 0.6875rem;
-
-    }
-
+ }
   }
-
 }
+
+
 @layer reveal {
 
   :is(.tag, h1, h2, .body-text, .button, .button-back) {
@@ -758,10 +786,9 @@
     translate: 0 0;
 
   }
-
-
-
 }
+
+
 @layer theme {
 
   :root {
@@ -833,10 +860,10 @@
       opacity: 0.35;
 
     }
-
   }
-
 }
+
+
 @layer responsive {
 
   @media (width <= 56.25em) { 
@@ -944,10 +971,10 @@
       margin-block-start: 1.25rem;
 
     }
-
   }
-
 }
+
+
 #s0 {
 
 position: relative;
