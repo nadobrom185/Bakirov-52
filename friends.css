@@ -355,7 +355,7 @@
     .scene-label {
 
       font-size: 0.6rem;
-color: var(--accent);
+	  color: var(--accent);
 
       margin-block-start: 0.4rem;
 
@@ -716,7 +716,7 @@ color: var(--accent);
       width: 0.6875rem;
 
       height: 0.6875rem;
- }
+	  }
   }
 }
 
